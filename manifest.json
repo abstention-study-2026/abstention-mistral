@@ -1,12 +1,14 @@
 {
   "researcher": 3,
+  "frozen": true,
+  "freeze_tag": "mistral-v1.0-freeze",
   "model_tag": "mistral:7b-instruct",
   "model_id": "6577803aa9a0",
   "sha256_digest": "f5074b1221da0f5a2910d33b642efa5b9eb58cfdddca1c79e16d7ad28aa2b31f",
   "quantization": "Q4_K_M",
   "ollama_version": "0.40.19",
   "os": "Windows 11",
-  "cpu": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+  "cpu": "PASTE_YOUR_CPU_NAME",
   "ram_gb": 7.78,
   "python_version": "3.12",
   "ollama_py_version": "0.6.4",
@@ -15,7 +17,17 @@
     "num_predict": 48,
     "seed": 42
   },
-  "core_tag": "none yet",
+  "decoding": {
+    "policy_A": { "temperature": 0.0, "top_p": 1.0, "samples": 1 },
+    "policy_B": { "temperature": 0.0, "top_p": 1.0, "samples": 1 },
+    "policy_C": { "temperature": 0.7, "top_p": 0.9, "samples": 5 }
+  },
+  "prompt_version": "v1",
+  "prompt_hashes_sha256": {
+    "policy_A_answer_only.txt": "cd8a86c7b8f5ca31e37fe99b7f81f4fc8129437b049f06d85d4139603fb3b21d",
+    "policy_B_confidence.txt": "76ee27e0c9019274b7decf4a17d7e884ed7f0214afedafe395e37b5d57a01df4"
+  },
+  "core_tag": "v1.0-freeze",
   "core_commit": "be5a7dd",
-  "date": "2026-12-03"
+  "date": "2026-12-16"
 }
